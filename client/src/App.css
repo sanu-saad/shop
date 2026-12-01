@@ -1,0 +1,134 @@
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 48px 20px;
+  background:
+    radial-gradient(ellipse at 12% 12%, rgba(196, 220, 255, 0.6), transparent 34%),
+    linear-gradient(135deg, #f5f7fc 0%, #edf2fa 100%);
+  color: #17243b;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.contact-card {
+  width: min(100%, 480px);
+  padding: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 24px 70px rgba(37, 57, 91, 0.12);
+}
+
+.card-heading {
+  margin-bottom: 30px;
+}
+
+.eyebrow {
+  color: #526fe0;
+  font-size: 0.72rem;
+  font-weight: 750;
+  letter-spacing: 0.14em;
+}
+
+.card-heading h1 {
+  margin: 10px 0 8px;
+  font-size: clamp(1.7rem, 5vw, 2.15rem);
+  font-weight: 750;
+  letter-spacing: -0.045em;
+}
+
+.card-heading p {
+  margin: 0;
+  color: #718096;
+  line-height: 1.6;
+}
+
+.contact-card .form-label {
+  margin-bottom: 8px;
+  color: #33425d;
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
+.contact-card .form-control {
+  min-height: 50px;
+  padding: 12px 15px;
+  border-color: #e0e6f0;
+  border-radius: 11px;
+  background-color: #fbfcfe;
+}
+
+.contact-card .form-control:focus {
+  border-color: #7187ed;
+  background-color: #fff;
+  box-shadow: 0 0 0 4px rgba(82, 111, 224, 0.12);
+}
+
+.submit-button {
+  display: flex;
+  min-height: 50px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 0;
+  border-radius: 11px;
+  background: linear-gradient(110deg, #526fe0, #7558d8);
+  font-weight: 650;
+  box-shadow: 0 9px 18px rgba(82, 111, 224, 0.2);
+}
+
+.submit-button:hover,
+.submit-button:focus-visible {
+  background: linear-gradient(110deg, #455fc8, #6548c7);
+}
+
+.submit-button span {
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+.form-error {
+  margin: -8px 0 14px;
+  color: #b42318;
+  font-size: 0.88rem;
+}
+
+.submitted-section {
+  margin-top: 30px;
+  padding-top: 24px;
+  border-top: 1px solid #e8edf5;
+}
+
+.submitted-section h2 {
+  margin: 0 0 12px;
+  color: #33425d;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.submitted-list {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.submitted-list li {
+  padding: 11px 14px;
+  border: 1px solid #e9edf6;
+  border-radius: 10px;
+  background: #f8f9fd;
+  color: #263650;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 520px) {
+  .contact-card {
+    padding: 30px 24px;
+  }
+}
